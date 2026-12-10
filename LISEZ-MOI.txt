@@ -1,0 +1,16 @@
+SAFAR ÉQUIPEMENTS — VERSION FRONTEND HTML / CSS / JAVASCRIPT
+
+OUVERTURE CONSEILLÉE (Windows + VS Code)
+1. Décompressez entièrement le ZIP (ne lancez pas index.html depuis l'aperçu ZIP).
+2. Dans VS Code : Fichier > Ouvrir un dossier.
+3. Sélectionnez le dossier SAFAR_EQUIPEMENTS_HTML_CSS_JS.
+4. Dans l'Explorateur VS Code, clic droit sur index.html.
+5. Choisissez « Open with Live Server ».
+6. Le navigateur doit afficher une adresse du type http://127.0.0.1:5500/index.html.
+
+IMPORTANT
+- Ne double-cliquez pas sur index.html : le catalogue utilise products.json et doit être servi par Live Server.
+- Les chemins des images et du catalogue sont maintenant relatifs au dossier du projet. Cela évite les erreurs quand le dossier est dans Téléchargements ou sur le Bureau.
+- Si « Open with Live Server » n'apparaît pas : installez l'extension Live Server de Ritwick Dey, puis redémarrez VS Code.
+- Fichiers principaux : index.html, style.css, app.js, products.json, products/, logo-safar.jpeg.
+- Le panier est conservé dans le navigateur (localStorage). Les demandes sont transmises par WhatsApp.
