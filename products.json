@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "Bac a lingee",
+    "name": "Bac a linge",
     "category": "Salle de bain",
     "image": "products/produit-01.jpeg",
     "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
@@ -37,7 +37,7 @@
   },
   {
     "id": 5,
-    "name": "Tapis anti dérapant Salle de bain",
+    "name": "Tapis anti dérapant Salle de bains",
     "category": "Salle de bain",
     "image": "products/produit-05.jpeg",
     "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
